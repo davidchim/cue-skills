@@ -1,0 +1,5 @@
+name: "grok-build"
+title: "Grok Build CLI — xAI 终端编程助手"
+description: "Use xAI's Grok Build terminal coding agent (the grok CLI) for coding, planning, editing, running commands, headless automation and ACP agent mode. Installed at ~/.grok/bin/grok, default model grok-4.7. Login is by the user; read-only on X — never post, reply, like, repost or follow."
+category: "Work and knowledge"
+include_in_prompt: false
