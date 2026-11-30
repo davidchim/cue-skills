@@ -1,0 +1,14 @@
+# VLESS 节点模板（优选 IP 用法）
+#
+# 地址填优选 IP，SNI 填优选域名，UUID 必须换成用户自己的。
+# 端口从 443、8443、2053、2083、2096 里选，443 不行先试 8443。
+# 备注格式：CF-运营商-端口，例如 CF-电信-443。
+
+# --- TCP + TLS（最常用）---
+vless://{UUID}@{IP}:{PORT}?encryption=none&security=tls&sni={优选域名}&fp=chrome&type=tcp#{备注}
+
+# --- WebSocket + TLS（备用，适合端口被干扰时）---
+vless://{UUID}@{IP}:{PORT}?encryption=none&security=tls&sni={优选域名}&fp=chrome&type=ws&path=%2F{路径}&host={优选域名}#{备注}
+
+# --- 填写示例（示例 IP，请替换为实测结果）---
+# vless://b0b0b0b0-0000-4000-8000-000000000000@104.16.132.229:443?encryption=none&security=tls&sni=cloudflare.seeck.cn&fp=chrome&type=tcp#CF-电信-443

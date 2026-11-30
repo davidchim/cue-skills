@@ -1,0 +1,5 @@
+name: "fxtwitter"
+title: "FxTwitter / FxEmbed — 免登录读 X 帖子"
+description: "Read public X (Twitter) posts, threads, conversations, profiles and search results without login or API key, via the FxEmbed API at api.fxtwitter.com. Use when the user shares an x.com or twitter.com link, or asks to read a public post, thread, profile or timeline. Read-only; cannot post, like, repost or search exhaustively."
+category: "Work and knowledge"
+include_in_prompt: false
