@@ -1,5 +1,16 @@
 # cue-skills
 
+## 一条链接全导入(总技能)
+
+在 Cue 里点左下角名字 > 设置 > 技能 > 添加 > 从 GitHub 导入,粘贴仓库链接:
+
+```
+https://github.com/davidchim/cue-skills
+```
+
+这会装进来一个叫 `all-skills` 的总技能,里面路由到下面 79 个子技能,用哪个任务它自己去读对应的子文件夹。不想用总技能时,仍可按下面清单逐个导单个技能。
+
+
 79 个 Agent Skills,给 Manus Cue 导入用。每个技能一个文件夹,里面有 `SKILL.md`(带 name/description 的 YAML frontmatter),Cue/Manus 认这个格式。
 
 ## 在 Cue 里导入
