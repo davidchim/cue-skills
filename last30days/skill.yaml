@@ -1,0 +1,5 @@
+name: "last30days"
+title: "last30days — 过去30天多平台调研"
+description: "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources. Use when the user asks for last-30-days research, what people are saying about a topic recently, or a meeting/company/person brief from recent community signal. Chinese triggers: 查最近30天 / 过去30天 / 最近一个月 / 最近有什么 / XXX最近怎么样 / 30天 / 查一下XXX最近. The user only sends a topic, never flags or a slash command; the agent picks all defaults."
+category: "Work and knowledge"
+include_in_prompt: false
