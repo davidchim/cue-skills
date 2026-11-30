@@ -1,0 +1,21 @@
+name: vps_node_redeploy_safety
+title: Proxy Node Redeploy Safety
+description: Keep a running proxy node alive while you reinstall, redeploy or reconfigure it, and fix the client and tunnel settings that break nodes after a restart.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-680b057b
+  - message:assistant-msg-d6c26ac8
+  - message:assistant-msg-a993c51b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No node redeploy in the window deletes a live protocol, loses a Reality private key, or breaks a working node without a verified pre-install backup on file, and every mihomo Reality config in the window uses client-fingerprint rather than fingerprint
+    window_days: 14
+  needs_review: false
+  rationale: The corpus shows the same redeploy shape breaking live nodes repeatedly in the 2026-11-29 window. A v2ray-agent install deleted Xray entirely, deleted other protocols without backup and lost the Reality private key (assistant-msg-680b057b), and stopping sing-box killed the existing sing-box by process group and interrupted the original six CloudCone nodes for minutes (assistant-msg-d6c26ac8). The install also failed twice before a third success. Separately, a mihomo Reality node failed before dialing because the fingerprint field was used instead of client-fingerprint (assistant-msg-a993c51b), and a Nodaroo restart rewrote the WebSocket path to a UUID path and made the Cloudflare node return 404. The existing scene file on node deployment does not cover any of these three mechanisms, and the closest custom skills (cloud-exit-node-deploy and cf-edge-node) are not managed by this loop and do not cover VPS redeploy safety, so a new managed skill is the right fix. It preserves the user's 2026-11-29 confirmation that v2ray-agent is fine to use, and adds the backup, process, client-field and pinned-path checks that would have prevented each failure.
+  review_after: 2026-12-13T12:23:37.112746+00:00
+  reviewed_at: 2026-11-29T12:23:37.112746+00:00
+  run_id: sirun_210e1dcd07a44e338f31c1d69628b47a
